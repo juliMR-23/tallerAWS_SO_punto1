@@ -1,0 +1,12 @@
+# Archivos de texto sueltos
+*.txt
+
+# Carpetas de prueba local
+newDirReadme
+pruebaMultiArchivo
+
+# Archivos ocultos del sistema op / editores
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
